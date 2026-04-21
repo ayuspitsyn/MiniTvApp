@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">MiniTvApp</string>
+    <string name="error_no_videos">Нет видео для отображения</string>
 </resources>
